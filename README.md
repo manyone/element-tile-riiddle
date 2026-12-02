@@ -11,22 +11,3 @@ A daily word puzzle where every answer is spelled with periodic table symbols �
 
 Each tile is a real chemical element. **Ac** contributes A-C, **Ti** contributes T-I — so **Ac|Ti|O|N** spells ACTION. Some tiles are decoys. The category tag (NM, TM, NG…) tells you the element type at a glance.
 
-## 
-
-python -m http.server 8080
-
-
-
-Open `http://localhost:8080` in your browser.
-
-## Project structure
-
-| File            | Purpose                                                 |
-| --------------- | ------------------------------------------------------- |
-| `index.html`    | The game (single-file HTML/CSS/JS)                      |
-| `puzzles.json`  | Generated puzzle data — loaded automatically if present |
-| `curation.csv`  | Clue editing sheet (content pipeline)                   |
-| `build_game.py` | Converts curation.csv into puzzles.json                 |
-| `sheet.py`      | Builds the curation view from raw definitions           |
-
-## Content pipeline
